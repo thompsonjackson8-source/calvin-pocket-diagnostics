@@ -66,7 +66,19 @@ Connect your Flipper Zero via USB and install using:
 ufbt launch
 ```
 
-The expanded OBD-II lookup feature requires a separate diagnostic database. Database distribution and installation instructions are currently being prepared.
+## Installing the OBD-II database
+
+The expanded OBD-II lookup requires a separate database. From the repository directory, with Python 3 installed, run:
+
+```bash
+python tools/build_obd_database.py
+```
+
+An internet connection is required for this initial download. The builder creates `CalvinData/calvin_obd3.bin`. In qFlipper's file manager, copy this file to the root of the microSD card (the device path is `/ext/calvin_obd3.bin`). Keep the downloaded upstream license and source notice with the data.
+
+Open Calvin Pocket and try P0300. Use Left/Right on a result to browse available manufacturer definitions. Heavy-duty lookup currently includes only a limited built-in reference, not the complete SAE or OEM databases.
+
+The standalone builder still needs a clean-install test. See [third-party notices](THIRD_PARTY_NOTICES.md) for attribution and limitations.
 
 ## Why Calvin?
 
