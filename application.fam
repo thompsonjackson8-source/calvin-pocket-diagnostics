@@ -1,0 +1,17 @@
+# For details & more options, see documentation/AppManifests.md in firmware repo
+
+App(
+    appid="calvin_pocket",  # Must be unique
+    name="Calvin Pocket Diagnostics",  # Displayed in menus
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="calvin_pocket_app",
+    stack_size=4 * 1024,
+    fap_category="Tools",
+    # Optional values
+    fap_version="0.8",
+    fap_icon="calvin_pocket.png",  # 10x10 1-bit PNG
+    fap_description="Offline automotive and heavy-duty diagnostic reference",
+    fap_author="Jackson Thompson",
+    fap_weburl="https://github.com/thompsonjackson8-source/calvin-pocket-diagnostics",
+    fap_icon_assets="images",  # Image assets to compile for this application
+)
